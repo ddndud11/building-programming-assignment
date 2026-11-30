@@ -164,6 +164,18 @@ body {
   color: var(--navy-900);
 }
 
+.nav-github-link {
+  text-decoration: none;
+  border-color: rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+}
+
+.nav-github-link:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
 .badge-count {
   display: inline-flex;
   align-items: center;

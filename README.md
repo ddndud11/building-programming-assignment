@@ -2,6 +2,9 @@
 
 건축기계설비공학 분야의 주요 공학 계산(덕트 풍량, 덕트 단면적, 실내 환기량, 펌프 양정)을 별도의 백엔드나 데이터베이스 없이 웹 브라우저에서 즉시 수행할 수 있는 반응형 프론트엔드 웹 애플리케이션입니다.
 
+- **배포 사이트 바로가기**: https://ddndud11.github.io/building-programming-assignment/
+- **계산 검증 테스트 페이지**: https://ddndud11.github.io/building-programming-assignment/tests/verify.html
+
 ## 프로젝트 폴더 구조
 
 ```text
